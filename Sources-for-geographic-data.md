@@ -1,18 +1,18 @@
 # Current
 
 ## GADM:
-This site has shapefiles for administrative units of various levels.  Some of these administrative units are outdated or inaccurate.
+This site has shapefiles for administrative units of various levels.  Some of these administrative units are outdated or inaccurate. https://gadm.org/data.html
 
 ## GAUL:
-This site has administrative 1 and 2 regions every year from 1990-2015, and some lower level shapefiles.  Some of these administrative units are not the official recognized units of that year.
+This site has administrative 1 and 2 regions every year from 1990-2015, and some lower level shapefiles.  Some of these administrative units are not the official recognized units of that year. http://www.fao.org/geonetwork/srv/en/metadata.show%3Fid%3D12691
 
 # Potential
 
 ## OpenStreetMap
-This site has polygons for lots of things, and an api to pull data.
+This site has polygons for lots of things, and an api to pull data. https://www.openstreetmap.org
 
 ## Humanitarian Data Exchange
-This site has shapefiles for many administrative units.
+This site has shapefiles for many administrative units. https://data.humdata.org/
 
 ## Statoids:
 This site has a long descriptive list of geographic sources of data and standards: http://www.statoids.com/details.html
